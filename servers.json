@@ -1,0 +1,15 @@
+[
+  {
+    "serverId": 1,
+    "ip": "188.127.241.74",
+    "port": "1457",
+    "serverName": "EMERALD WORLD ROLEPLAY",
+    "onlinePlayers": 0,
+    "maxPlayers": 1000,
+    "isAvailable": true,
+    "description": "Official Emerald World Roleplay Server",
+    "region": "India",
+    "bonusLabel": "OFFICIAL",
+    "serverColor": "#00C853"
+  }
+]
